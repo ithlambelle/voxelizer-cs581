@@ -1,0 +1,3 @@
+/Users/culubo/Desktop/Voxelizer/Voxelizer Contents/build/CMakeFiles/voxelizer.dir
+/Users/culubo/Desktop/Voxelizer/Voxelizer Contents/build/CMakeFiles/edit_cache.dir
+/Users/culubo/Desktop/Voxelizer/Voxelizer Contents/build/CMakeFiles/rebuild_cache.dir
